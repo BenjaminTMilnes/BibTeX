@@ -41,6 +41,8 @@ namespace BibTeX.Tests
         [InlineData("title-", "title")]
         [InlineData("title=", "title")]
         [InlineData("title={}", "title")]
+        [InlineData("title=[]", "title")]
+        [InlineData("title=()", "title")]
         public void GetFieldNameTest1(string input, string fieldName)
         {
             var bibtexDeserializer = new BibTeXDeserializer();
